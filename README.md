@@ -39,11 +39,11 @@ Typical outputs include:
 ```
 <outdir>/
   ├── coverage_regions.bed
-  ├── vcfeval/
-  │     ├── tp.vcf.gz
-  │     ├── fp.vcf.gz
-  │     ├── fn.vcf.gz
-  │     └── summary.txt
+  └── vcfeval/
+        ├── tp.vcf.gz
+        ├── fp.vcf.gz
+        ├── fn.vcf.gz
+        └── summary.txt
 ```
 
 These outputs are the **input** for all downstream steps.
